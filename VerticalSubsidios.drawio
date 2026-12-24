@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="26.2.4">
+  <diagram name="Página-1" id="l9MVBk2Et-zXdzopNNSU">
+    <mxGraphModel dx="2087" dy="687" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-1" target="Fm5b-Sw1ZSLLrRd-H_Aj-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-1" value="Operadores de Recaudo PILA" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="67" y="142" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-2" target="Fm5b-Sw1ZSLLrRd-H_Aj-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-2" target="Fm5b-Sw1ZSLLrRd-H_Aj-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-2" value="Distribución" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="230" y="156.5" width="120" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-5" value="Bancos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="230" y="245" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-7" target="Fm5b-Sw1ZSLLrRd-H_Aj-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-7" target="Fm5b-Sw1ZSLLrRd-H_Aj-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-7" value="COMFAMA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" parent="1" vertex="1">
+          <mxGeometry x="422" y="142" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-9" target="Fm5b-Sw1ZSLLrRd-H_Aj-14" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-9" value="Información - Novedades" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" parent="1" vertex="1">
+          <mxGeometry x="594" y="69" width="120" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-10" target="Fm5b-Sw1ZSLLrRd-H_Aj-13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-10" value="Datos Finacieros" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" parent="1" vertex="1">
+          <mxGeometry x="594" y="233" width="120" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-13" value="Financiera / Contable&amp;nbsp;&lt;div&gt;Cuentas&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" parent="1" vertex="1">
+          <mxGeometry x="807" y="156.5" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-14" value="&lt;div&gt;Datos Maestros&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" parent="1" vertex="1">
+          <mxGeometry x="807" y="95" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-18" target="Fm5b-Sw1ZSLLrRd-H_Aj-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-18" value="EMPRESAS" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-93" y="142" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-19" target="Fm5b-Sw1ZSLLrRd-H_Aj-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-19" value="COMFAMA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" parent="1" vertex="1">
+          <mxGeometry x="-155" y="502" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-20" target="Fm5b-Sw1ZSLLrRd-H_Aj-25" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-20" value="APORTE&lt;div&gt;x Empresa x&amp;nbsp;&lt;/div&gt;&lt;div&gt;Empleado&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" parent="1" vertex="1">
+          <mxGeometry x="18" y="500" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-23" value="APORTE&lt;div&gt;no Identifcado&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="18" y="576" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-25" value="Motor&lt;div&gt;Reglas&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" parent="1" vertex="1">
+          <mxGeometry x="230" y="500" width="120" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-26" value="Empresa" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" parent="1" vertex="1">
+          <mxGeometry x="357" y="500" width="120" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-27" value="Cotizante" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#C73500;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=#000000;fillColor=#fa6800;" parent="1" vertex="1">
+          <mxGeometry x="357" y="551" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-28" value="Persona a Cargo" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#C73500;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=#000000;fillColor=#fa6800;" parent="1" vertex="1">
+          <mxGeometry x="357" y="593" width="120" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-29" value="Liquidación&lt;div&gt;de Cuota Monetaria&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" parent="1" vertex="1">
+          <mxGeometry x="484" y="500" width="120" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="Fm5b-Sw1ZSLLrRd-H_Aj-31" target="Fm5b-Sw1ZSLLrRd-H_Aj-13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-31" value="Giro" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" parent="1" vertex="1">
+          <mxGeometry x="611" y="500" width="120" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-33" value="Valor del Aporte&lt;div&gt;Empresa&lt;/div&gt;&lt;div&gt;Empleado&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" parent="1" vertex="1">
+          <mxGeometry x="932" y="95" width="120" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-34" value="Gestión Reglas de Negocio&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1250" y="393" width="200" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-35" value="Gestión Liquidación" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1250" y="441" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-36" value="Gestión Seguimiento Financiera&amp;nbsp;&lt;div&gt;y Contable&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1251" y="486" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-38" value="Portal Afiliaciones&lt;div&gt;Web&lt;/div&gt;&lt;div&gt;(Fuente de datos)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" parent="1" vertex="1">
+          <mxGeometry x="16.5" y="650" width="157" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-39" value="Afiliados / No Afiliados" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=16;fontColor=default;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="213" y="88" width="176" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-40" value="Afiliados&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=18;fontColor=default;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="335" y="466" width="134" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Fm5b-Sw1ZSLLrRd-H_Aj-41" value="ERP" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=18;fontColor=default;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="803" y="62" width="134" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

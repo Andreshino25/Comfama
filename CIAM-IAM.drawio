@@ -1,0 +1,254 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36" version="26.0.15">
+  <diagram name="Página-1" id="NE-nmQrWswY_dd7QyD9x">
+    <mxGraphModel dx="1114" dy="993" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hOrro9XeZozMuGgDN71F-2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="2165" y="92" width="62" height="312" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-2" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="258" y="109" width="570" height="244" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-3" value="User Onboarding" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="418" y="229" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-5" value="Omni-channel&amp;nbsp;&lt;br&gt;Support" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="288" y="229" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-6" value="Progressive Profiling" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="548" y="229" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-7" value="Single Sing-On" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="678" y="229" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-8" value="User Profile Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="678" y="159" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-9" value="Fraud Detection" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="418" y="159" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-10" value="Authentication" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="288" y="159" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-11" value="GDR- Consent and Privacy Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="548" y="159" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-12" value="Customer Identity and Access Management" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="398" y="119" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-13" value="Customers" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/management_governance/My_Customers.svg;" parent="1" vertex="1">
+          <mxGeometry x="317" y="20.5" width="69" height="56.00000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-14" value="" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://cdn0.iconfinder.com/data/icons/software-engineering-and-video-gaming/512/70_Agreement_deal_handshake_Business_partner-128.png" parent="1" vertex="1">
+          <mxGeometry x="517" y="-5.5" width="110" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-17" value="Partners" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="537" y="70.5" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-18" value="Companies" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://cdn1.iconfinder.com/data/icons/science-technology-outline-24-px/24/factory_company_building_manufacturer_powerplant-128.png" parent="1" vertex="1">
+          <mxGeometry x="645" y="5" width="68" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-20" value="HEC" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/SAP_HANA_on_Azure.svg;" parent="1" vertex="1">
+          <mxGeometry x="291" y="439.67" width="50" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-21" value="On-Prem" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#3F8624;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.file_cache_on_premises_nfs_linked_datasets;" parent="1" vertex="1">
+          <mxGeometry x="389" y="431.67" width="41" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-23" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://inforges.es/wp-content/uploads/2022/07/migracion-aws.png;" parent="1" vertex="1">
+          <mxGeometry x="567" y="407" width="144" height="95.77" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-22" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://www.imagar.com/wp-content/uploads/2018/06/azure.png;" parent="1" vertex="1">
+          <mxGeometry x="460" y="416.67" width="122" height="76.44" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-24" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://ivanchavez.me/wp-content/uploads/2022/08/gc.png;" parent="1" vertex="1">
+          <mxGeometry x="669" y="410.42" width="147" height="82.69" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-25" value="Integration layer" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=19;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="258" y="359" width="574" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-26" value="Security layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;horizontal=0;fontSize=19;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="197" y="109" width="54" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-34" value="Escalar Capacidades Comerciales" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1145" y="216" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-35" value="&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;Drivers&lt;/font&gt;&lt;/b&gt;&lt;br style=&quot;font-size: 16px;&quot;&gt;&lt;br style=&quot;font-size: 16px;&quot;&gt;- Consistente&lt;br style=&quot;font-size: 16px;&quot;&gt;- Moderna&lt;br style=&quot;font-size: 16px;&quot;&gt;- Adaptable&lt;br style=&quot;font-size: 16px;&quot;&gt;- Simple&lt;br style=&quot;font-size: 16px;&quot;&gt;- Segura" style="text;strokeColor=none;fillColor=none;spacing=4;spacingTop=0;whiteSpace=wrap;overflow=hidden;rounded=0;html=1;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="885" y="145.75" width="129" height="168.5" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-36" value="" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;strokeColor=#0080F0;shadow=0;dashed=0;shape=mxgraph.ios7.icons.flag;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1234" y="207" width="56" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-38" value="" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;notch=0;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1022" y="216" width="78" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="g3Vw-we19S9CTJp4b5wU-40" target="g3Vw-we19S9CTJp4b5wU-41" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-40" target="g3Vw-we19S9CTJp4b5wU-42" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-40" target="g3Vw-we19S9CTJp4b5wU-45" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=4;" parent="1" target="g3Vw-we19S9CTJp4b5wU-77" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1478" y="407" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1478" y="526" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-40" value="Strategy / Initiative" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://www.openaccessgovernment.org/wp-content/uploads/2021/09/image001-5.png;fontStyle=1;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry x="1345" y="117" width="266" height="262.72" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="g3Vw-we19S9CTJp4b5wU-41" target="g3Vw-we19S9CTJp4b5wU-49" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-41" target="g3Vw-we19S9CTJp4b5wU-50" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-41" value="Negocio&lt;br&gt;Servicios Financieros&lt;br&gt;" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://cdn4.iconfinder.com/data/icons/business-660/512/17_team_group_meeting_business-128.png" parent="1" vertex="1">
+          <mxGeometry x="1753" y="94" width="58" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-42" target="g3Vw-we19S9CTJp4b5wU-53" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-42" value="Negocio&lt;br&gt;Subsidios" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://cdn4.iconfinder.com/data/icons/business-660/512/17_team_group_meeting_business-128.png" parent="1" vertex="1">
+          <mxGeometry x="1758" y="219" width="58" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="g3Vw-we19S9CTJp4b5wU-45" target="g3Vw-we19S9CTJp4b5wU-55" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.117;entryY=0.467;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-45" target="g3Vw-we19S9CTJp4b5wU-56" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-45" value="Negocio&lt;br&gt;Comercio electrónico" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://cdn4.iconfinder.com/data/icons/business-660/512/17_team_group_meeting_business-128.png" parent="1" vertex="1">
+          <mxGeometry x="1755" y="343" width="58" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-49" target="g3Vw-we19S9CTJp4b5wU-80" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1949" y="-49" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-49" value="Banking&lt;br&gt;App (3)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1919" y="63.5" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-50" value="Score&lt;br&gt;App (2)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1921" y="129.5" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-53" value="Cuota Monetaria&lt;br&gt;App (2)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1926" y="218" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-55" value="Tienda Virtual B2C" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1926" y="311" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-56" value="Tienda Virtual B2B" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1926" y="380.5" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="hOrro9XeZozMuGgDN71F-2" target="g3Vw-we19S9CTJp4b5wU-77" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2196" y="526" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-61" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="2082" y="92" width="62" height="312" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.017;entryY=0.625;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-59" target="g3Vw-we19S9CTJp4b5wU-49" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-59" target="g3Vw-we19S9CTJp4b5wU-50" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hOrro9XeZozMuGgDN71F-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="g3Vw-we19S9CTJp4b5wU-59" target="hOrro9XeZozMuGgDN71F-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-59" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.customer_gateway;fillColor=#F58534;gradientColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2091" y="103" width="44" height="45.5" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-65" target="g3Vw-we19S9CTJp4b5wU-53" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hOrro9XeZozMuGgDN71F-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-65" target="hOrro9XeZozMuGgDN71F-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-65" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.customer_gateway;fillColor=#F58534;gradientColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2091" y="225" width="44" height="45.5" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-67" target="g3Vw-we19S9CTJp4b5wU-55" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="g3Vw-we19S9CTJp4b5wU-67" target="g3Vw-we19S9CTJp4b5wU-56" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hOrro9XeZozMuGgDN71F-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="g3Vw-we19S9CTJp4b5wU-67" target="hOrro9XeZozMuGgDN71F-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-67" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.customer_gateway;fillColor=#F58534;gradientColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2091" y="347" width="44" height="45.5" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-70" value="Customers" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/management_governance/My_Customers.svg;" parent="1" vertex="1">
+          <mxGeometry x="2395" y="132" width="69" height="56.00000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-71" value="" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://cdn0.iconfinder.com/data/icons/software-engineering-and-video-gaming/512/70_Agreement_deal_handshake_Business_partner-128.png" parent="1" vertex="1">
+          <mxGeometry x="2361" y="185" width="110" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-72" value="Partners" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2389" y="261" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-73" value="Employees" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://cdn1.iconfinder.com/data/icons/science-technology-outline-24-px/24/factory_company_building_manufacturer_powerplant-128.png" parent="1" vertex="1">
+          <mxGeometry x="2460" y="169.5" width="68" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-74" value="" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;notch=0;fillColor=#e1d5e7;strokeColor=#9673a6;rotation=-180;" parent="1" vertex="1">
+          <mxGeometry x="2284" y="207" width="70" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-75" value="Adapter" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="2082" y="62" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="g3Vw-we19S9CTJp4b5wU-77" target="g3Vw-we19S9CTJp4b5wU-83" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-77" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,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;" parent="1" vertex="1">
+          <mxGeometry x="1743" y="513.6700000000001" width="145" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-80" value="EDA" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://cloud.modyocdn.com/uploads/64c708a7-40a2-4de2-844b-ff7207483962/original/event_microservices_3.png;clipPath=inset(0% 16% 0% 0.33% round 5%);fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1550" y="-90" width="312" height="83.28" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-83" value="EDA" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=https://cloud.modyocdn.com/uploads/64c708a7-40a2-4de2-844b-ff7207483962/original/event_microservices_3.png;clipPath=inset(0% 16% 0% 0.33% round 5%);fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1650.94" y="565" width="328.06" height="87.57" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-85" value="Alto acople" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="747" y="104.5" width="88" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g3Vw-we19S9CTJp4b5wU-86" value="Bajo acople" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="2266" y="177" width="88" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hOrro9XeZozMuGgDN71F-1" value="Security &amp;amp; Integration" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="291" y="298" width="508" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="hOrro9XeZozMuGgDN71F-3" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.customer_gateway;fillColor=#F58534;gradientColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2174" y="103" width="44" height="45.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hOrro9XeZozMuGgDN71F-4" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.customer_gateway;fillColor=#F58534;gradientColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2174" y="225" width="44" height="45.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hOrro9XeZozMuGgDN71F-5" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.customer_gateway;fillColor=#F58534;gradientColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2174" y="347" width="44" height="45.5" as="geometry" />
+        </mxCell>
+        <mxCell id="hOrro9XeZozMuGgDN71F-6" value="CIAM Gateway" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="2165" y="62" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0-OkDO6ZBQZTLetqfNpZ-1" value="Employess" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.users.um_enabled_user;" parent="1" vertex="1">
+          <mxGeometry x="430" y="15" width="58" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="EqhO56hoCGXCoJqayO-j-1" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Mosaic&lt;/h1&gt;&lt;p&gt;- ¿Integración con Sistemas Legados?&lt;/p&gt;&lt;p&gt;- ¿Administración de Plataforma (Soporte)?&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- Dependencias del sistema.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- ¿Limitaciones de personalización, que no puedo hacer?&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- Curva de aprendizaje.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- Qué tipo de integraciones requiere desarrollo o no se integra.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;-&amp;nbsp; Latencia en la integración o flujos.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- Un usuario en muchos servicios del onboarding progresivo.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- Modelo centralizado. Proxy&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="826" y="423" width="382" height="331" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

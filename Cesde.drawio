@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="24.8.8">
+  <diagram name="Página-1" id="PZr10ro9UGmlobZJ1q22">
+    <mxGraphModel dx="1311" dy="1098" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xaJFM0T6gSt4wt_1c7h2-3" target="xaJFM0T6gSt4wt_1c7h2-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-3" value="&lt;b&gt;Server App&lt;/b&gt;" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="111" y="192" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-4" value="&lt;b&gt;Server DB&lt;/b&gt;" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="276" y="192" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-7" value="Financiero" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="807" y="-129" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-8" value="Consolidación" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="39" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-9" value="Transacción" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="168" y="49" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-10" value="Arquitectura de Negocio" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="807" y="-63" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-11" value="Integración" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="296" y="49" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-13" value="Procesos" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="39" y="-15" width="378" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-14" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Bullets&lt;/h1&gt;&lt;p&gt;1. Proceso de negocio vs Tec&lt;/p&gt;&lt;p&gt;2. Problemas financieros&lt;/p&gt;&lt;p&gt;3.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="47" y="551" width="397" height="191" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-15" value="SIIMET" style="html=1;shape=mxgraph.sysml.sendSigAct;strokeWidth=2;whiteSpace=wrap;align=center;" vertex="1" parent="1">
+          <mxGeometry x="827" y="51" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xaJFM0T6gSt4wt_1c7h2-16" target="xaJFM0T6gSt4wt_1c7h2-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-16" value="SIIGO" style="html=1;shape=mxgraph.sysml.sendSigAct;strokeWidth=2;whiteSpace=wrap;align=center;" vertex="1" parent="1">
+          <mxGeometry x="988" y="51" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-17" value="Pasarela&amp;nbsp;&lt;div&gt;Pago&lt;/div&gt;" style="html=1;shape=mxgraph.sysml.sendSigAct;strokeWidth=2;whiteSpace=wrap;align=center;" vertex="1" parent="1">
+          <mxGeometry x="827" y="183" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-18" value="Matriculas" style="html=1;shape=mxgraph.infographic.ribbonSimple;notch1=0;notch2=20;align=center;verticalAlign=middle;fontSize=14;fontStyle=0;fillColor=#FFFFFF;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="108" y="146" width="248" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-20" value="Pagos" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="425" y="-17" width="120" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-21" value="Planeación" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="436" y="275" width="120" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-22" value="Programación" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="564" y="275" width="120" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-23" value="Recaudo" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="262" y="413" width="120" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-24" value="Autogestión&lt;div&gt;Gestión del Estudiante&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="693" y="275" width="120" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-25" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Bullets&lt;/h1&gt;&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Corto plazo&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;1. Proteger el ecosistema actual.&lt;/p&gt;&lt;p&gt;2. Levantar el proceso y analizar las brechas para hacer implementaciones y darle continuidad de negocio.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Largo plazo&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Plan de trabajo para un deber ser:&lt;/p&gt;&lt;p&gt;1. Arquitectura empresarial: Encontrar relación de procesos vs base tecnológica.&amp;nbsp;&lt;/p&gt;&lt;p&gt;2. Gobierno de TI (base de conocimiento - lineamientos - políticas - buenas prácticas).&lt;/p&gt;&lt;p&gt;c. Modelo operativo.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="608" y="532" width="576" height="401" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="xaJFM0T6gSt4wt_1c7h2-15" target="xaJFM0T6gSt4wt_1c7h2-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-27" value="Facturación&lt;div&gt;CxP&lt;/div&gt;&lt;div&gt;Activos&lt;/div&gt;&lt;div&gt;Facturación&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1153" y="38" width="120" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-29" value="SIESA" style="html=1;shape=mxgraph.sysml.sendSigAct;strokeWidth=2;whiteSpace=wrap;align=center;" vertex="1" parent="1">
+          <mxGeometry x="990" y="126" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xaJFM0T6gSt4wt_1c7h2-30" value="Word-manager" style="html=1;shape=mxgraph.sysml.sendSigAct;strokeWidth=2;whiteSpace=wrap;align=center;" vertex="1" parent="1">
+          <mxGeometry x="990" y="272" width="100" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

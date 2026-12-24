@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.4">
+  <diagram name="Página-1" id="O8GYV6bCm4yTsZ6AjPyR">
+    <mxGraphModel dx="976" dy="545" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ogf0dc7KLyaQQR2nYjXK-1" value="Impuestos" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="52" y="118" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Ogf0dc7KLyaQQR2nYjXK-2" value="Facturas Cliente" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="75" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ogf0dc7KLyaQQR2nYjXK-3" value="Informe Retención" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="75" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ogf0dc7KLyaQQR2nYjXK-4" value="Certificado Retención" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="191" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ogf0dc7KLyaQQR2nYjXK-5" value="Declaración DIAN" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="121" y="191" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,138 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.1.1">
+  <diagram name="Página-1" id="XL0c_-8ki4xXJwc7eQF2">
+    <mxGraphModel dx="930" dy="522" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8EP22Obkh5NQsthyRMrr-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-2" target="8EP22Obkh5NQsthyRMrr-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-2" value="Gestión de afiliados" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="205" y="245" width="120" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-3" target="8EP22Obkh5NQsthyRMrr-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-3" value="Gestión de cesantía" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="205" y="284" width="120" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-4" target="8EP22Obkh5NQsthyRMrr-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-4" value="&lt;strong data-end=&quot;552&quot; data-start=&quot;526&quot;&gt;Cumplimiento normativo&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="204" y="404" width="120" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-5" target="8EP22Obkh5NQsthyRMrr-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-5" value="&lt;span data-start=&quot;322&quot; data-end=&quot;347&quot;&gt;Gestión de beneficios&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="204" y="323" width="120" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-6" target="8EP22Obkh5NQsthyRMrr-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-6" value="&lt;strong data-end=&quot;677&quot; data-start=&quot;634&quot;&gt;Gestión de capacitación y empleabilidad&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="205" y="443" width="120" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-7" target="8EP22Obkh5NQsthyRMrr-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-7" value="&lt;span data-start=&quot;430&quot; data-end=&quot;447&quot;&gt;Pagos y giros&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="204" y="363" width="120" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-8" target="8EP22Obkh5NQsthyRMrr-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-8" value="&lt;strong data-end=&quot;792&quot; data-start=&quot;767&quot;&gt;Atención al ciudadano&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="205" y="505" width="120" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-9" target="8EP22Obkh5NQsthyRMrr-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-9" value="&lt;strong data-end=&quot;898&quot; data-start=&quot;875&quot;&gt;Analítica y control&lt;/strong&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="205" y="545" width="120" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-10" value="Capacidades de Negocio" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="232" y="193" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-11" value="Capacidades de Tecnología" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="499" y="186" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-12" target="8EP22Obkh5NQsthyRMrr-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-12" value="Gestión de identidades, integración con RUAF/Registro Civil, GIASS" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="405" y="245" width="289" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-17" target="8EP22Obkh5NQsthyRMrr-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-17" value="Integración con el Servicio Público de Empleo (SPE), carga de documentos, workflow/BPM" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="405" y="284" width="290" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-20" target="8EP22Obkh5NQsthyRMrr-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-20" value="Motor de reglas de negocio, integración con PILA, cálculo automatizado" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="405" y="323" width="291" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-22" target="8EP22Obkh5NQsthyRMrr-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-22" value="Integración con bancos, pasarela de pagos, seguridad transaccional" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="405" y="363" width="293" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-24" target="8EP22Obkh5NQsthyRMrr-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-24" value="Motor de reglas flexible, auditoría digital, trazabilidad de procesos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="405.5" y="404" width="295.5" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-26" target="8EP22Obkh5NQsthyRMrr-49">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="777" y="461" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-26" value="Integración con SPE, LMS (Learning Management System), trazabilidad de cursos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="405" y="443" width="298" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-28" target="8EP22Obkh5NQsthyRMrr-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-28" value="Portales web y apps, notificaciones multicanal (correo, SMS, WhatsApp)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="405.5" y="505" width="296.5" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="8EP22Obkh5NQsthyRMrr-30" target="8EP22Obkh5NQsthyRMrr-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-30" value="Data warehouse, analítica, BI, detección de fraude, dashboards regulatorios" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="405.5" y="545" width="297.5" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-33" value="CIAM - GIASS" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="774" y="245" width="289" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-38" value="BackOffice - Flujos en Workflow Microsoft" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="774" y="284" width="290" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-41" value="Nuevo - Bussines Rule" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="775" y="323" width="288" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-43" value="Nuevo - Dispersión&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="776" y="363" width="288" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-45" value="Nuevo - Bussines Rule" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="777" y="403" width="288" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-49" value="Aula Digital&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="776" y="443" width="290" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-50" value="Omnicanalidad" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="777" y="505" width="291" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8EP22Obkh5NQsthyRMrr-52" value="Capacidad de Analitica" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="777" y="545" width="293" height="36" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,766 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="25.0.3">
+  <diagram name="Página-1" id="YuTidy94lP5IHdEwO3qh">
+    <mxGraphModel dx="3663" dy="565" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-1" value="Gestión Académica&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-187" y="128" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-3" value="Contabilidad&lt;div&gt;- Ingreso&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="147" y="128" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-4" value="Financiero&lt;div&gt;- Auxiliar&lt;/div&gt;&lt;div&gt;- Mayor&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="481" y="128" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-5" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Brechas&lt;/span&gt;&lt;/h1&gt;&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;1. Maya curricular. El maestro de pensum.&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;2. NO tiene controles en la gestión académica.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;3. El cargue de las tarifas son individuales&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;4. No hay proceso de carga masiva de las tarifas&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;5. La configuración de fechas y extemporaneidad es&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;&amp;nbsp; &amp;nbsp; manual por cada curso.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;6. Se requiere identificar los pagos que se encuentran por Datafono&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="293" y="302" width="501" height="257" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-6" target="3NTV3oGK_LpBy-CkFtnw-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-6" value="Liquidación" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-424" y="720" width="120" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-7" target="3NTV3oGK_LpBy-CkFtnw-14" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-7" value="Planeación" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-426" y="282" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-12" value="Estudiante" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-464" y="863" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-14" target="3NTV3oGK_LpBy-CkFtnw-16" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-165" y="367" />
+              <mxPoint x="-303" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-14" target="3NTV3oGK_LpBy-CkFtnw-17" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-14" value="Pre-Alistamiento Financiero&amp;nbsp;&lt;div&gt;Acuerdos Comerciales&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-225" y="274" width="120" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-16" value="Masivo" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-363" y="399" width="120" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-17" value="Individual" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-117" y="404.5" width="120" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-20" target="3NTV3oGK_LpBy-CkFtnw-17" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-20" value="Control de tarifas&lt;div&gt;Flujo de aprobación&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="104" y="383.5" width="120" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-22" value="Carga masiva" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-243" y="414.5" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-23" value="Valores y fechas de matricula" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-119" y="487" width="120" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-24" target="3NTV3oGK_LpBy-CkFtnw-23" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-24" value="Extemporaneo" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="109" y="479" width="120" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-26" value="Conceptos adicionales a la matricula" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-117" y="571" width="120" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-27" target="3NTV3oGK_LpBy-CkFtnw-28" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-27" value="Políticas Financieras&lt;div&gt;Novedad de Egreso&lt;/div&gt;&lt;div&gt;Saldos a favor&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-117" y="653" width="120" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-28" value="Registro y Control" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="119" y="620" width="120" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-31" value="&lt;div&gt;&lt;div&gt;Fecha de liquidación Limite&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-117" y="735" width="120" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-32" target="3NTV3oGK_LpBy-CkFtnw-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-32" value="&lt;div&gt;&lt;div&gt;Control de subsidios y Becas&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-117" y="784" width="120" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-33" value="&lt;div&gt;&lt;div&gt;Fechas de vencimiento&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="44" y="784" width="120" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-34" value="&lt;div&gt;&lt;div&gt;Recursos $$ de proyectos&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="177" y="784" width="120" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-36" value="Asesor" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-329" y="860" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-37" target="3NTV3oGK_LpBy-CkFtnw-38" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-37" target="3NTV3oGK_LpBy-CkFtnw-39" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-37" target="3NTV3oGK_LpBy-CkFtnw-40" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-37" value="Oferta académica&lt;div&gt;Valores a Pagar&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-464" y="941" width="252" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-38" value="Credito Comfama" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-466" y="1014" width="252" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-39" target="3NTV3oGK_LpBy-CkFtnw-44" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-39" value="Pagar en linea" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-203" y="1014" width="252" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-40" target="3NTV3oGK_LpBy-CkFtnw-46" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-40" target="3NTV3oGK_LpBy-CkFtnw-48" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-40" value="Pago fisico ( en banco)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="55" y="1012" width="252" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-44" value="PayZen" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-203" y="1105" width="252" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-46" value="Banco" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="75" y="1103" width="160" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-48" value="Sede Cesde" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="248" y="1105" width="160" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-50" value="Datafono" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="256" y="1190" width="160" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.451;entryY=0.08;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-48" target="3NTV3oGK_LpBy-CkFtnw-50" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-52" value="PARAMETRIZACIONES DE LA PLATAFORMA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="64" y="856" width="368" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-53" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Plan de acción&lt;/span&gt;&lt;/h1&gt;&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;Posibles tareas.&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;1. Definir el modelo contable y financiero.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;2. Agregar flujo de aprobación planeación - matrículas - financiera.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;3. Permitir carga masiva de tarifas por parte de financiera.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;5. Carga masiva también aplica para fecha límite de pago y extemporaneidad.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;6. Implementar campo para digitar pago por datáfono y cruzarlo con Asobarcaría.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;7. Implementar acuerdos comerciales sobre los planes de estudio Empresarial Descuento. desde la plataforma.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;8. Integración con la plataforma de contabilidad de los asientos contables Incluye Ingreso becas.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;9. Asobarcaría se debe cargar en el módulo de Contabilidad - Tesoreria&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial; font-size: 12px; font-weight: normal;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="848" y="383.5" width="501" height="343.5" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-57" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Contabilidad&lt;/h1&gt;&lt;p&gt;1. Matrículas -&amp;gt; Asiento de matrículas.&lt;/p&gt;&lt;p&gt;2. ¡Diario de matrículas con un valor pagado y su&amp;nbsp; medio de pago&lt;/p&gt;&lt;p&gt;3. Debemos partir que esos asientos deben ir a la &lt;b&gt;contabilidad&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;4. A contabilidad Saldos a favor - Becas.&amp;nbsp;&lt;/p&gt;&lt;p&gt;5. Qué datos se requieren para conciliar bancos.&amp;nbsp;&amp;nbsp;&lt;/p&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-162" y="2463" width="546" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-58" target="3NTV3oGK_LpBy-CkFtnw-59" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-58" value="Servidor de Aplicaciones&lt;div&gt;IIS&lt;/div&gt;" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/web_server.svg;" parent="1" vertex="1">
+          <mxGeometry x="-475" y="1817.5" width="81.6" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-59" value="Plataforma" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-200" y="1441.5" width="120" height="839" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-61" value="Académico" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-61" y="1449" width="120" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-62" value="Plataforma" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-892" y="1730" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-63" value="Plataforma" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-892" y="1796" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-64" value="Plataforma" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-889" y="1862" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-65" value="&lt;span style=&quot;background-color: initial;&quot;&gt;Front&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Angular V.14&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="68" y="1533" width="120" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-67" value="Back sln&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;NET 6.0&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="68" y="1452" width="120" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-68" value="Gestión Contenido&amp;nbsp;&lt;div&gt;Maya Curricular&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="196" y="1457.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-70" value="Autenticación" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="326" y="1457.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-71" value="Gestión de usuarios" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="326" y="1492.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-72" value="UO - Espacio - Región" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="456" y="1457.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-73" value="Reservas Espacios" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="456" y="1492.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-74" value="Registro y Control" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="326" y="1531.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-75" value="Gestión planes de Esudio" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="326" y="1566.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-76" value="Módulo de Talento Humano" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="459" y="1566.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-77" value="Módulo de cursos de extensión." style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="196" y="1492.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-78" value="Inter- operación con Moodle" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="197" y="1529.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-79" value="Reservas privadas" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="197" y="1566.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-80" value="Informes" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="456" y="1531.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-81" value="Matriculas" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-60" y="1608" width="120" height="199" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-82" value="Back sln&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;NET 6.0&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="71" y="1607" width="120" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-84" value="Gestión de estudiantes" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="197" y="1607" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-85" value="Gestión de horarios" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="197" y="1641" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-86" value="Gestión de notas" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="326" y="1607" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-87" value="Gestión de preinscripciones" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="327" y="1641" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-88" value="Liquidación y asiento de matriculas" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="456" y="1607" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-89" value="Gestión de Tarifas" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="459" y="1643" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-90" value="Admon. de presupuesto Comfama" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="200" y="1676" width="251" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-91" value="Administración de Saldos a favor" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="459" y="1679" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-92" value="Módulo de descuentos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="200" y="1710" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-93" value="Parametrización de Matrículas" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="326" y="1710" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-95" value="Informes" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="459" y="1715" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-97" value="Liquidación e informes de extensión" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="203" y="1744" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-98" value="Novedades de matricula" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="331" y="1744" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-99" value="Reconocimientos Internos y Externos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="459" y="1751" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-100" value="Gestión de hoja de vida de Extensión" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="203" y="1778" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-101" value="Reportes de Contabilidad" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="334" y="1778" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-103" value="Validar afiliación con externos - Comfama" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="459" y="1784" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-104" value="&lt;span style=&quot;background-color: initial;&quot;&gt;Front&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Angular V.16.2&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="75" y="1715" width="120" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-105" value="Gestion Docente" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-60" y="1812" width="120" height="199" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-106" value="Back sln&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;NET 8.0&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="68" y="1813" width="120" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-107" value="&lt;span style=&quot;background-color: initial;&quot;&gt;Front&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Angular V.17&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="68" y="1914" width="120" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-108" value="Gestón de notas y asistencia" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="201.5" y="1817" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-109" value="Admin&amp;nbsp;&lt;div&gt;Registro y control&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="201.5" y="1850" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-113" value="Certificación" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-61" y="2016" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-114" value="Proveedores" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-60" y="2103" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-115" value="Registro" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="75" y="2129.5" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-116" value="Word Manager" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="393" y="2073" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-118" value="Integraciones&lt;div&gt;Net 6.0&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-60" y="2190" width="120" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-119" value="Bancos - Asobancaria" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="64" y="2190" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-120" value="Comfama - Créditos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="64" y="2223" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-121" value="Correos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="64" y="2256" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-122" value="Payzen" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="188" y="2190" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-123" value="Payzen" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="188" y="2223" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-124" value="Token" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="191" y="2256" width="120" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-125" value="SQL SERVER 2022&lt;div&gt;Standard Datacenter 10&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="image;html=1;image=img/lib/clip_art/computers/Database_128x128.png" parent="1" vertex="1">
+          <mxGeometry x="-471" y="2043" width="77.6" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-126" value="&lt;b&gt;Contabilidad&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-444" y="2846" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-127" value="Activos fijos&lt;div&gt;2 contables&lt;/div&gt;&lt;div&gt;Auxiliar&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-193" y="2887" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-128" value="Bancos&amp;nbsp;&lt;div&gt;Tesorería&lt;/div&gt;&lt;div&gt;Cuentas Mayores&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="2728" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-129" value="Bancos&amp;nbsp;&lt;div&gt;Tesorería&lt;/div&gt;&lt;div&gt;Cuentas Mayores&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="2728" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-130" value="Anticipos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-509" y="3084" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-131" value="Word-Manager" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-509" y="2997" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-135" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-132" target="3NTV3oGK_LpBy-CkFtnw-133" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="3152" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-136" value="Recibo Caja" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="3NTV3oGK_LpBy-CkFtnw-135" vertex="1" connectable="0">
+          <mxGeometry x="0.2624" y="1" relative="1" as="geometry">
+            <mxPoint x="16" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-132" target="3NTV3oGK_LpBy-CkFtnw-137" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="124.02263157894751" y="2917" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="124" y="2966" />
+              <mxPoint x="124" y="2882" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-139" value="Regular - Factura Electrónica" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="3NTV3oGK_LpBy-CkFtnw-138" vertex="1" connectable="0">
+          <mxGeometry x="0.0447" y="3" relative="1" as="geometry">
+            <mxPoint x="33" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-132" value="Ingresos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="2966" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-133" value="Financiera" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="219" y="3111" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-134" value="Contabilidad" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-623" y="2881" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-137" value="DataFinanzas&lt;div&gt;Facturación&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="313.97" y="2841" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-140" target="3NTV3oGK_LpBy-CkFtnw-137" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-140" value="SIIMED" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="313.97" y="2694" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-143" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-142" target="3NTV3oGK_LpBy-CkFtnw-137" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-142" value="Matrículas" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="2841" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-147" value="SOHO" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="522" y="2959" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-148" value="CxP" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="664" y="3084" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-156" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-149" target="3NTV3oGK_LpBy-CkFtnw-155" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-149" value="Aprobación" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="857" y="2732" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-154" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-150" target="3NTV3oGK_LpBy-CkFtnw-149" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-150" value="Word Manager" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="894" y="2430" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-152" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-151" target="3NTV3oGK_LpBy-CkFtnw-150" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-153" value="Cuentas de cobro&lt;div&gt;Deducciones&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="3NTV3oGK_LpBy-CkFtnw-152" vertex="1" connectable="0">
+          <mxGeometry x="-0.2477" y="-1" relative="1" as="geometry">
+            <mxPoint x="-2" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-151" value="Correo" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1255" y="2433" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-157" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-155" target="3NTV3oGK_LpBy-CkFtnw-140" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-159" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-155" target="3NTV3oGK_LpBy-CkFtnw-158" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-155" value="Contabilidad" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="582" y="2680" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-158" value="SIESA" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="505" y="2436" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-165" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-163" target="3NTV3oGK_LpBy-CkFtnw-164" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-163" value="Conciliación de cuentas" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1186" y="2598" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-164" value="Fecolfin" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1294" y="2745" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-166" value="Bancos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1174" y="3126" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-167" value="Registro y Control" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="136" y="3353" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-171" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-168" target="3NTV3oGK_LpBy-CkFtnw-170" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-174" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-168" target="3NTV3oGK_LpBy-CkFtnw-173" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-175" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-168" target="3NTV3oGK_LpBy-CkFtnw-172" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-177" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-168" target="3NTV3oGK_LpBy-CkFtnw-176" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-168" value="Registro y Control&lt;div&gt;Sandra&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="361" y="3359" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-169" value="Conexión de negocios" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="346" y="3466" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-170" value="Requisitos académicos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="562" y="3348" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-172" value="Caracterización&lt;div&gt;de estudiantes&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="566" y="3261" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-173" value="Certificación de Estudiantes" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="562" y="3435" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-179" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-176" target="3NTV3oGK_LpBy-CkFtnw-178" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-184" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-176" target="3NTV3oGK_LpBy-CkFtnw-183" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-186" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-176" target="3NTV3oGK_LpBy-CkFtnw-185" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-176" value="Novedades&amp;nbsp;&lt;div&gt;Académicas&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="562" y="3522" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-178" value="Retiro completo&lt;div&gt;Control!&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="864" y="3522" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-180" value="Requisitos de&amp;nbsp;&lt;div&gt;Grados&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="562" y="3612" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-183" value="Retiro Crédito" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="864" y="3432" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-185" value="Retiro individual autonomo" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="864" y="3612" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-192" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-189" target="3NTV3oGK_LpBy-CkFtnw-190" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-193" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-189" target="3NTV3oGK_LpBy-CkFtnw-191" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-189" value="Expansión" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="71" y="4033" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-197" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-190" target="3NTV3oGK_LpBy-CkFtnw-196" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-199" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-190" target="3NTV3oGK_LpBy-CkFtnw-198" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-203" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-190" target="3NTV3oGK_LpBy-CkFtnw-202" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-190" value="Relacionamiento con Alianzas" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="327" y="3984" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-195" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-191" target="3NTV3oGK_LpBy-CkFtnw-194" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-191" value="Operaciones&lt;div&gt;9 Sedes&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="323" y="4093" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-194" value="Académico&lt;div&gt;Administrativo&lt;/div&gt;&lt;div&gt;Comercial&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="339" y="4252" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-201" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-196" target="3NTV3oGK_LpBy-CkFtnw-200" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-196" value="Venta Empresarial" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="576" y="3938.5" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-198" value="Ley de Emprendimiento" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="578" y="4029.5" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-200" value="Escuela Empresarial" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="774" y="3875" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-202" value="Alianza / Ingreso" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="331" y="3798" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-204" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Deber ser&lt;/span&gt;&lt;/h1&gt;&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;font-size: 12px; font-weight: 400;&quot;&gt;1. Hacer solicitud acuerdo comercial y generar factura.&amp;nbsp;&lt;/span&gt;&lt;/h1&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="23" y="4404" width="568" height="231" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-207" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-205" target="3NTV3oGK_LpBy-CkFtnw-206" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-219" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-205" target="3NTV3oGK_LpBy-CkFtnw-213" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-220" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-205" target="3NTV3oGK_LpBy-CkFtnw-216" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-222" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-205" target="3NTV3oGK_LpBy-CkFtnw-221" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-205" value="Tesorería" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="64" y="4585" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-209" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-206" target="3NTV3oGK_LpBy-CkFtnw-208" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-211" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-206" target="3NTV3oGK_LpBy-CkFtnw-210" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-206" value="Académico" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="4522" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-208" value="Facturación" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="570" y="4464" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-210" value="Generación de Diferidos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="566" y="4585" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-212" value="Generación de Diferidos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="566" y="4723" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-214" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-213" target="3NTV3oGK_LpBy-CkFtnw-212" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-213" value="Contabilidad" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="347" y="4723" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-215" value="Origo" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="566" y="4828" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-217" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-216" target="3NTV3oGK_LpBy-CkFtnw-215" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-216" value="Cartera" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="346" y="4828" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-221" value="Conciliación&amp;nbsp;&lt;div&gt;bancaria&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="347" y="4944" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-225" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-223" target="3NTV3oGK_LpBy-CkFtnw-224" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-223" value="Financiera" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="83" y="5161" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-224" value="Creación de Centros de Costos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="357" y="5104" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-226" value="SIESA - Nomina" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="876" y="5164" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-227" value="Presupuesto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="80" y="5254" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-228" value="Adinfo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="81.5" y="5343" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-233" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-229" target="3NTV3oGK_LpBy-CkFtnw-232" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-229" value="Catálogo de Productos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-282" y="5412" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-231" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="3NTV3oGK_LpBy-CkFtnw-230" target="3NTV3oGK_LpBy-CkFtnw-229" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-230" value="Archivo maestro" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-432" y="5552" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-232" value="Empresas&amp;nbsp;&lt;div&gt;Comfama&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-105" y="5412" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-234" value="Cada mes se consolida la factura" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-137" y="5640" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-235" value="Pago de Comfama" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-56" y="5484" width="120" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-236" value="Venta directa" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-141" y="5730" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-237" value="Ventas B2C" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-146" y="5819" width="127" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="3NTV3oGK_LpBy-CkFtnw-238" value="VM" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=20;" parent="1" vertex="1">
+          <mxGeometry x="-504" y="2197" width="141" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="Tjz_DVWLt1WyqZ5ZCHZs-1" target="Tjz_DVWLt1WyqZ5ZCHZs-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-1" value="Comercial" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="68" y="5909" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-2" value="Cada mes se consolida la factura" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="370" y="5662" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="Tjz_DVWLt1WyqZ5ZCHZs-3" target="Tjz_DVWLt1WyqZ5ZCHZs-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-3" value="SOHO" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-137" y="5961" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-5" value="ANDES BPO" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="308" y="5779" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-6" value="Presencial" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="5867" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-8" value="Jueves 12" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="44" y="6062" width="120" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-9" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Heading&lt;/h1&gt;&lt;p&gt;- Consultoria contable (). felcofic&amp;nbsp; Juan Camilo&lt;/p&gt;&lt;p&gt;- Asesoria tributaria Luz Elena&lt;/p&gt;&lt;p&gt;- Consultor de SIIMED. Wilson Torres.&lt;/p&gt;&lt;p&gt;- Ana Maria Giraldo Vice&lt;/p&gt;&lt;p&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;*Líder&amp;nbsp;Planeación Financiera David García&lt;/p&gt;&lt;p&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; *Finanzas Sergio Garcez&lt;/p&gt;&lt;p&gt;- Margarita Henao Directora de Tesoreria y Cartera&lt;/p&gt;&lt;p&gt;&amp;nbsp; - Robert Restrepo de Academia&lt;/p&gt;&lt;p&gt;- Lina Galviz Directora de Ecositstema empresarial&lt;/p&gt;&lt;p&gt;- Mariana Correa Directora de expansión.&lt;/p&gt;&lt;p&gt;- Giovanny Muñoz Líder de conexión Empresarial.&lt;/p&gt;&lt;p&gt;- Nataly Perez Auditor Senior.&lt;/p&gt;&lt;p&gt;- Laura Valencia BO de Comfama.&lt;/p&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="242" y="5968" width="426" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-10" value="Proyectos" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-624" y="6544" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-11" value="Implementación" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-464" y="6544" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-12" value="Diseño&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap-mode: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22rounded%3D1%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22-464%22%20y%3D%226544%22%20width%3D%22120%22%20height%3D%2260%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-326" y="6631" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-13" value="Ejecución" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-176" y="6631" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Tjz_DVWLt1WyqZ5ZCHZs-14" value="Ejecución" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-32" y="6629" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-1" value="Sistema Académico" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="-1851" y="4263.5" width="92" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-2" value="Interfaz Contable" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="-1720" y="4260" width="92" height="488" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-3" value="ERP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="-1461" y="4260" width="92" height="482" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-4" value="Registro automatizado de transacciones" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-1649" y="4274" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-5" value="Conectividad e integración con otros sistemas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-1646" y="4341" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-6" value="Generación de estados financieros automáticos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="-1646" y="4409" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-7" value="Conciliación bancaria" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-1646" y="4476" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-8" value="Control de impuestos y obligaciones fiscales" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1646" y="4541" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-9" value="Manejo de cuentas por cobrar y por pagar" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1646" y="4606" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-10" value="Seguridad y auditoría" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1646" y="4672" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-11" value="SaaS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="-1852" y="4530" width="92" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-12" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;fillColor=#f8cecc;strokeColor=#b85450;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-1518" y="4510" as="sourcePoint" />
+            <mxPoint x="-1473" y="4510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-13" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;br&gt;&lt;/h1&gt;&lt;li&gt;Generación automática de asientos contables.&lt;/li&gt;&lt;li&gt;Conexión con bancos para conciliaciones.&lt;/li&gt;&lt;li&gt;Cumplimiento fiscal y normativo.&lt;/li&gt;&lt;li&gt;Reportes personalizados para la toma de decisiones.&lt;/li&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1338" y="4390" width="312" height="191" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-14" value="&lt;h3&gt;&lt;strong&gt;1. Compatibilidad e integración técnica&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;API’s (Interfaz de Programación de Aplicaciones):&lt;/strong&gt; Verifica que el ERP y los sistemas contables permitan una integración mediante API’s REST o SOAP.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Intercambio de datos:&lt;/strong&gt; Debe soportar formatos estándar como &lt;strong&gt;JSON, XML, CSV&lt;/strong&gt; para el envío y recepción de información.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Bases de datos:&lt;/strong&gt; Asegúrate de que ambos sistemas puedan conectarse a través de &lt;strong&gt;bases de datos relacionales&lt;/strong&gt; (SQL Server, Oracle, MySQL).&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Conectividad en tiempo real:&lt;/strong&gt; La interfaz debe actualizar los datos contables en &lt;strong&gt;tiempo real&lt;/strong&gt; o con sincronización programada (batch).&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-2035" y="4794" width="518" height="191" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-16" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;strong style=&quot;background-color: initial; font-size: 12px;&quot;&gt;2. Gestión automatizada de procesos contables&lt;/strong&gt;&lt;/h1&gt;&lt;p&gt;La interfaz debe integrar de manera automática las transacciones provenientes del ERP y realizar tareas como:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Registro de asientos contables&lt;/strong&gt; derivados de:&lt;ul&gt;&lt;li&gt;Ventas y facturación&lt;/li&gt;&lt;li&gt;&lt;font color=&quot;#ff0000&quot;&gt;Compras y cuentas por pagar&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font color=&quot;#ff3333&quot;&gt;Pagos y cobranzas&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font color=&quot;#ff3333&quot;&gt;Nómina y provisiones&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Generación de registros contables periódicos&lt;/strong&gt; como depreciación y amortización.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Cierres contables automáticos:&lt;/strong&gt; Manejo mensual y anual.&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-1427" y="4774" width="448" height="264" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-17" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;strong style=&quot;background-color: initial; font-size: 12px;&quot;&gt;3. Adaptabilidad a la normativa contable y fiscal&lt;/strong&gt;&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;Capacidad de cumplir con normas.&lt;/li&gt;&lt;li&gt;Generación automática de &lt;strong&gt;impuestos&lt;/strong&gt; y retenciones aplicables, por ejemplo:&lt;ul&gt;&lt;li&gt;IVA&lt;/li&gt;&lt;li&gt;Retenciones de nómina.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;Cumplimiento de &lt;strong&gt;facturación electrónica&lt;/strong&gt; y reportes fiscales&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-2027" y="5111" width="475" height="217" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-19" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;strong style=&quot;background-color: initial; font-size: 12px;&quot;&gt;4. Funcionalidades clave que debe cubrir la interfaz contable&lt;/strong&gt;&lt;/h1&gt;&lt;h4&gt;&lt;strong&gt;a) Integración con módulos del ERP&lt;/strong&gt;&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Módulo de ventas:&lt;/strong&gt; Generar cuentas por cobrar y registrar ingresos.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Módulo de compras:&lt;/strong&gt; Registrar cuentas por pagar y gastos.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Inventario:&lt;/strong&gt; Controlar costos de ventas e inventario.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nómina:&lt;/strong&gt; Provisiones de salarios, deducciones y pasivos laborales.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tesorería/Bancos:&lt;/strong&gt; Automatización de la conciliación bancaria&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;h4&gt;&lt;strong&gt;c) Contabilidad analítica o costos&lt;/strong&gt;&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Integración con centros de costos y unidades de negocio.&lt;/li&gt;&lt;li&gt;Capacidad de asignar gastos, ingresos y activos a proyectos o áreas específicas.&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;h4&gt;&lt;strong&gt;d) Generación de estados financieros&lt;/strong&gt;&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Generación en tiempo real de:&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Balance general&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Estado de resultados&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Flujo de efectivo&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;Reportes configurables y adaptables a la normativa.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;h4&gt;&lt;strong&gt;e) Reportería y análisis financiero&lt;/strong&gt;&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Herramientas de &lt;strong&gt;Business Intelligence (BI)&lt;/strong&gt;: Capacidad de generar análisis financieros y gráficos en tiempo real.&lt;/li&gt;&lt;li&gt;Reportes personalizados y exportación a &lt;strong&gt;Excel, PDF, Power BI&lt;/strong&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1464" y="5104" width="485" height="501" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.024;entryY=0.775;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="ayJqNLv-KH9ZD8KjYCJS-11" target="ayJqNLv-KH9ZD8KjYCJS-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.017;entryY=0.227;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="ayJqNLv-KH9ZD8KjYCJS-1" target="ayJqNLv-KH9ZD8KjYCJS-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-22" value="DEFINICIÓN FINANCIERA Y CONTABLE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="-1720" y="4172" width="202" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-23" value="SIIMED&lt;div&gt;Corto Plazo&lt;/div&gt;&lt;div&gt;2-3 meses&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="-1459" y="4179.5" width="88" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ayJqNLv-KH9ZD8KjYCJS-24" value="?&lt;div&gt;Largo Plazo&lt;/div&gt;&lt;div&gt;8-9 meses&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="-1299" y="4179.5" width="88" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
