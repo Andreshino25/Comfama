@@ -1,0 +1,137 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36" version="24.7.17">
+  <diagram name="Página-1" id="H5NPTbVWIC2noiwO0bCG">
+    <mxGraphModel dx="1621" dy="596" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hKSha3PBzqtpIGQEz12z-2" value="" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#515151;shape=mxgraph.mscae.system_center.admin_console" vertex="1" parent="1">
+          <mxGeometry x="61" y="91" width="50" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-3" value="SALUD CONTINUA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="354" y="584" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-4" value="Red de Amor" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="139" y="122" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-5" value="Red de Amor" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="367" y="51" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-6" value="Fuentes de Datos" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="266" y="21" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-7" target="hKSha3PBzqtpIGQEz12z-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-7" target="hKSha3PBzqtpIGQEz12z-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-7" value="Usuario" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="1" y="337" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-8" target="hKSha3PBzqtpIGQEz12z-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-8" value="RED DE AMOR" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="177" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-10" target="hKSha3PBzqtpIGQEz12z-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-10" value="NUTRICIÓN SALUDABLE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="174" y="370" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-19" value="CROME" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="754" y="622" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;flowAnimation=1;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-20" target="hKSha3PBzqtpIGQEz12z-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-20" value="Registro de&amp;nbsp;&lt;div&gt;Atención&lt;/div&gt;" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="428" y="630" width="107" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-24" value="RIPS" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="831" y="671" width="81" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-25" value="VTEX" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="532" y="331" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-12" value="Compra" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="597" y="376" width="92" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-29" value="AGENDAMIENTO" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="717" y="62" width="146" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-30" target="hKSha3PBzqtpIGQEz12z-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-30" value="COCO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="369" y="331" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-33" value="Capacidad&amp;nbsp; de Contenido y Catalogo" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="199" y="229" width="83" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-34" value="Capacidad de Agendamiento" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="387.5" y="229" width="83" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-36" value="Capacidad de Compra" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="546" y="229" width="83" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-37" value="Capacidad Prestación del Servicio" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="368" y="518" width="83" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-38" value="Capacidad Cuentas Medicas" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="787.5" y="559" width="83" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;flowAnimation=1;dashed=1;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-43" target="hKSha3PBzqtpIGQEz12z-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="552.7777709960938" y="521.2221984863281" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="284" y="551" />
+              <mxPoint x="234" y="551" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-47" value="Consume" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="hKSha3PBzqtpIGQEz12z-45">
+          <mxGeometry x="-0.396" y="1" relative="1" as="geometry">
+            <mxPoint x="-25" y="-54" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;flowAnimation=1;dashed=1;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-43" target="hKSha3PBzqtpIGQEz12z-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="157" y="611" />
+              <mxPoint x="157" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-48" value="Consume" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="hKSha3PBzqtpIGQEz12z-46">
+          <mxGeometry x="-0.5313" y="-4" relative="1" as="geometry">
+            <mxPoint x="43" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-43" value="" style="shape=mxgraph.sap.icon;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;strokeWidth=1;strokeColor=#D5DADD;fillColor=#EDEFF0;gradientColor=#FCFCFC;gradientDirection=west;aspect=fixed;SAPIcon=SAP_Job_Scheduling_service" vertex="1" parent="1">
+          <mxGeometry x="266" y="589" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-3" target="hKSha3PBzqtpIGQEz12z-43">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="324" y="614" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;" edge="1" parent="1" source="hKSha3PBzqtpIGQEz12z-52" target="hKSha3PBzqtpIGQEz12z-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-52" value="" style="strokeColor=#dddddd;shadow=1;strokeWidth=1;rounded=1;absoluteArcSize=1;arcSize=2;" vertex="1" parent="1">
+          <mxGeometry x="591" y="630" width="90" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-53" value="Task&#xa;Queues" style="sketch=0;dashed=0;connectable=0;html=1;fillColor=#757575;strokeColor=none;shape=mxgraph.gcp2.task_queues;part=1;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;spacingLeft=5;fontSize=12;" vertex="1" parent="hKSha3PBzqtpIGQEz12z-52">
+          <mxGeometry y="0.5" width="32" height="32" relative="1" as="geometry">
+            <mxPoint x="5" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hKSha3PBzqtpIGQEz12z-57" value="Canal WEB" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-16" y="430" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
